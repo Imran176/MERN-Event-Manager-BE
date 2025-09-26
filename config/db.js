@@ -6,7 +6,7 @@ var done = clc.magentaBright.bold;
 
 const connectDB = async () => {
   const conn = await mongoose.connect(
-    process.env.MONGODB_URI || "mongodb://localhost:27017/eventmanager",
+    process.env.MONGO_URI || "mongodb://localhost:27017/eventmanager",
     {
       useNewUrlParser: true,
       useUnifiedTopology: true,
